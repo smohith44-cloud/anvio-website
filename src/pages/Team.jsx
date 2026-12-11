@@ -73,7 +73,7 @@ function TeamMemberItem({ member, index = 0, forceVisible = false }) {
 function GroupHeader({ title, count }) {
   return (
     <div className="flex items-center gap-4">
-      <h2 className="shrink-0 font-mono text-[12px] font-medium tracking-[0.14em] uppercase text-[var(--accent-sky)]">
+      <h2 className="shrink-0 font-mono text-[12px] font-medium tracking-[0.14em] uppercase text-[var(--text-primary)]">
         {title}
       </h2>
       <span aria-hidden="true" className="h-px flex-1 bg-[var(--border-subtle)]" />

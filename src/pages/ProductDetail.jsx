@@ -139,7 +139,7 @@ export default function ProductDetail({ slug: forcedSlug }) {
             {product.techGroups?.map((group) => (
               <Reveal key={group.group}>
                 <Card className="h-full space-y-3">
-                  <h3 className="font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--accent-sky)]">
+                  <h3 className="font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--text-primary)]">
                     {group.group}
                   </h3>
                   <div className="flex flex-wrap gap-2">

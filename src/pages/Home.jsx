@@ -136,7 +136,6 @@ export default function Home() {
                     initial={prefersReducedMotion ? false : { opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ duration: 0.25, delay: 0.34 }}
-                    className="text-[var(--accent-sky)]"
                   >
                     .
                   </motion.span>
@@ -232,7 +231,7 @@ export default function Home() {
             <Reveal className="space-y-5 lg:col-span-5">
               <SectionLabel number="01" label={homeData.whoWeAre.labelText} />
               <h2 className="max-w-[18ch]">
-                Rooted in <span className="text-[var(--accent-sky)]">Care.</span> Driven by Engineering.
+                Rooted in Care. Driven by Engineering.
               </h2>
 
               <div className="space-y-2 pt-2">
@@ -258,11 +257,8 @@ export default function Home() {
           <Reveal>
             <div className="border-t border-[var(--border-subtle)] pt-12 space-y-5">
               <SectionLabel label="OUR PHILOSOPHY" />
-              <h2 className="max-w-[24ch] text-[var(--text-primary)]">
-                Building technology with{' '}
-                <span className="text-[var(--accent-sky)]">purpose</span>, innovation with{' '}
-                <span className="text-[var(--accent-amber)]">care</span> and success through{' '}
-                <span className="text-white">mentorship</span>.
+              <h2 className="max-w-[24ch]">
+                Building technology with purpose, innovation with care and success through mentorship.
               </h2>
               <LineDraw width={160} height={4} d="M 0 2 L 160 2" stroke="#38BDF8" strokeWidth={1.5} />
             </div>
@@ -293,7 +289,7 @@ export default function Home() {
               <div className="space-y-3">
                 <SectionLabel number="04" label="FEATURED PRODUCTS" />
                 <h2 className="max-w-[20ch]">
-                  Built In-House for <span className="text-[var(--accent-sky)]">Real-World Impact</span>
+                  Built In-House for Real-World Impact
                 </h2>
               </div>
               <Button to="/products" variant="secondary">
@@ -364,7 +360,7 @@ export default function Home() {
             <div className="max-w-2xl space-y-3">
               <SectionLabel number="05" label="WHY CHOOSE ANVIO TECH" />
               <h2 className="max-w-[20ch]">
-                Engineering Discipline Meets <span className="text-[var(--accent-sky)]">Human Mentorship</span>
+                Engineering Discipline Meets Human Mentorship
               </h2>
             </div>
           </Reveal>
@@ -400,7 +396,7 @@ export default function Home() {
             <div className="space-y-3">
               <SectionLabel number="06" label="PEOPLE" />
               <h2 className="max-w-[20ch]">
-                People Building With <span className="text-[var(--accent-sky)]">Care and Precision.</span>
+                People Building With Care and Precision.
               </h2>
             </div>
             <Button to="/team" variant="secondary">
@@ -454,7 +450,7 @@ export default function Home() {
               <div className="space-y-3">
                 <SectionLabel number="07" label="SHAPING FUTURE ENGINEERS" accent="amber" />
                 <h2 className="max-w-[20ch]">
-                  Hands-On Five-Day <span className="text-[var(--accent-amber)]">Technical Workshops</span>
+                  Hands-On Five-Day Technical Workshops
                 </h2>
               </div>
               <Button to="/workshops" variant="primary" accent="amber">

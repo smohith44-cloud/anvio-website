@@ -6,6 +6,7 @@ import { company } from '../../data/company';
 import { products } from '../../data/products';
 import { usePrefersReducedMotion } from '../../hooks/usePrefersReducedMotion';
 import { Container } from '../ui/Container';
+import { AnimatedLogo } from '../ui/AnimatedLogo';
 import { cn } from '../../utils/cn';
 
 const NAV_LINKS = [
@@ -149,13 +150,15 @@ export function Navbar() {
           <div className="flex items-center gap-5">
             <Link
               to="/"
-              className="flex shrink-0 items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-dark)] rounded"
+              className="flex shrink-0 items-center overflow-visible focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-dark)] rounded"
               aria-label={`${company.name} Home`}
             >
-              <img
+              <AnimatedLogo
                 src={company.logo.src}
                 alt="ANVIO TECH logo"
                 className="h-10 w-auto object-contain md:h-11"
+                sweepMode="navbar"
+                pulseRing
               />
             </Link>
 

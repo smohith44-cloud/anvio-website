@@ -39,8 +39,7 @@ export function ServicesPreviewSection() {
             <div className="space-y-3">
               <SectionLabel number="03" label="SERVICES" />
               <h2 className="max-w-[20ch]">
-                End-to-End Capabilities Across{' '}
-                <span className="text-[var(--accent-sky)]">Four Domains</span>
+                End-to-End Capabilities Across Four Domains
               </h2>
             </div>
             <Button to="/services" variant="secondary">

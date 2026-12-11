@@ -184,6 +184,40 @@
   }
 }
 
+@keyframes anvioLogoSweep {
+  0% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-20deg);
+  }
+}
+
+@keyframes anvioEmblemPulse {
+  0% {
+    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0.45;
+  }
+  40% {
+    transform: translate(-50%, -50%) scale(1.5);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.5);
+    opacity: 0;
+  }
+}
+
+.anvio-logo-sweep-band {
+  animation-name: anvioLogoSweep;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+.anvio-logo-pulse {
+  animation: anvioEmblemPulse 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
@@ -191,8 +225,18 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
+  .anvio-logo-pulse,
+  .anvio-logo-sweep-mask {
+    display: none !important;
+  }
 }
 
 html[data-motion="paused"] * {
   animation-play-state: paused !important;
+}
+
+html[data-motion="paused"] .anvio-logo-pulse,
+html[data-motion="paused"] .anvio-logo-sweep-mask {
+  display: none !important;
 }

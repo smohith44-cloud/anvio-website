@@ -5,7 +5,6 @@ import { cn } from '../../utils/cn';
 
 export function TextReveal({
   text,
-  highlightText = '',
   as: Component = 'h2',
   delay = 0,
   animateOnMount = false,
@@ -14,27 +13,17 @@ export function TextReveal({
   const prefersReducedMotion = usePrefersReducedMotion();
   const [forceVisible, setForceVisible] = useState(false);
   const words = text.split(' ');
-  const highlightWords = highlightText ? highlightText.split(' ') : [];
 
   useEffect(() => {
     const timer = window.setTimeout(() => setForceVisible(true), 1500);
     return () => window.clearTimeout(timer);
   }, []);
 
-  const isHighlighted = (word, index) => {
-    if (!highlightWords.length) return false;
-    const startIdx = words.length - highlightWords.length;
-    return index >= startIdx && word === highlightWords[index - startIdx];
-  };
-
   if (prefersReducedMotion) {
     return (
       <Component className={className}>
         {words.map((word, index) => (
-          <span
-            key={`${word}-${index}`}
-            className={isHighlighted(word, index) ? 'text-[var(--accent-sky)]' : undefined}
-          >
+          <span key={`${word}-${index}`}>
             {word}
             {index < words.length - 1 ? ' ' : ''}
           </span>
@@ -48,10 +37,7 @@ export function TextReveal({
       {words.map((word, index) => (
         <span key={`${word}-${index}`} className="inline-block overflow-hidden">
           <motion.span
-            className={cn(
-              'inline-block',
-              isHighlighted(word, index) && 'text-[var(--accent-sky)]'
-            )}
+            className="inline-block"
             initial={{ opacity: 0.001, y: 16 }}
             animate={animateOnMount || forceVisible ? { opacity: 1, y: 0 } : undefined}
             whileInView={animateOnMount ? undefined : { opacity: 1, y: 0 }}

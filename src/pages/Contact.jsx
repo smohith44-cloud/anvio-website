@@ -517,9 +517,7 @@ export default function Contact() {
           <Reveal>
             <div className="space-y-3">
               <SectionLabel number="02" label="FAQ" />
-              <h2 className="max-w-[20ch]">
-                Questions, <span className="text-[var(--accent-sky)]">answered.</span>
-              </h2>
+              <h2 className="max-w-[20ch]">Questions, answered.</h2>
             </div>
           </Reveal>
 

@@ -126,7 +126,7 @@ export default function Technologies() {
             {technologyDomains.map((item) => (
               <Reveal key={item.id}>
                 <Card className="space-y-4">
-                  <h3 className="font-mono text-[12px] uppercase tracking-[0.14em] text-[var(--accent-sky)]">
+                  <h3 className="font-mono text-[12px] uppercase tracking-[0.14em] text-[var(--text-primary)]">
                     {item.domain}
                   </h3>
                   <div className="flex flex-wrap gap-2">

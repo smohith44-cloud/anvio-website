@@ -34,8 +34,7 @@ export function ProcessSection() {
           <div className="max-w-2xl space-y-3">
             <SectionLabel number="05" label="OUR PROCESS" />
             <h2 className="max-w-[20ch]">
-              How We Take Ideas From{' '}
-              <span className="text-[var(--accent-sky)]">Concept to Reality</span>
+              How We Take Ideas From Concept to Reality
             </h2>
           </div>
         </Reveal>

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { company } from '../../data/company';
 import { products } from '../../data/products';
 import { Container } from '../ui/Container';
+import { AnimatedLogo } from '../ui/AnimatedLogo';
 
 const QUICK_LINKS = [
   { label: 'Home', to: '/' },
@@ -30,11 +31,13 @@ export function Footer() {
       <Container className="py-16 sm:py-20">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
-            <Link to="/" className="inline-flex items-center">
-              <img
+            <Link to="/" className="inline-flex items-center overflow-visible rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-dark)]">
+              <AnimatedLogo
                 src={company.logo.src}
                 alt={company.logo.alt}
                 className="h-10 w-auto object-contain"
+                sweepMode="hover"
+                pulseRing={false}
               />
             </Link>
             <p className="text-sm leading-relaxed text-[var(--text-secondary)]">

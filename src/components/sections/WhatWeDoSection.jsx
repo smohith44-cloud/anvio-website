@@ -56,8 +56,7 @@ export function WhatWeDoSection() {
             <div className="space-y-3">
               <SectionLabel number="02" label="WHAT WE DO" />
               <h2 className="max-w-[20ch]">
-                Three Engineering Pillars,{' '}
-                <span className="text-[var(--accent-sky)]">Unified.</span>
+                Three Engineering Pillars, Unified.
               </h2>
             </div>
             <div
