@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="/site.webmanifest?v=2" />
+    <meta name="theme-color" content="#0A1020" />
+    <title>ANVIO TECH — Your Ideas. Your Learning. Your Way of Engineering.</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('anvio_motion_paused');
+          var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          var paused = saved !== null ? saved === '1' : reduced;
+          document.documentElement.dataset.motion = paused ? 'paused' : 'running';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--bg-base)] text-[var(--text-secondary)] antialiased selection:bg-[var(--accent-sky)]/30 selection:text-[var(--text-primary)]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
